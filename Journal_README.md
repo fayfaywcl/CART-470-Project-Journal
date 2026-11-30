@@ -2626,3 +2626,375 @@ During our next team meeting, we will review each other's work and compare the d
 We will also start focusing on that projector presentation, for example to try to test the game on a larger screen. This will help us evaluate how the visuals work in an exhibition setting and identify anything that needs to be adjusted before the final showcase.
 
 At the same time, we will begin organizing our project documentation using our previous notes and midterm presentation as references. Since the deadlines are approaching, I think it is important that we continue making progress on both the prototype and the documentation instead of leaving everything until the end.
+
+## JOURNAL-ENTRY-WK-11 ONE WEEK TO GO (26.11.2026 to 2.12.2026) 
+
+### Team Meeting
+
+During this week's team meeting, we went through the progress from each part of the team, including Unity development, the phone controller, visual design, and documentation. It was helpful to see how much progress everyone had made and to discuss how the different parts of the project were starting to come together as we moved closer to the exhibition.
+
+At this stage, the game is becoming much more tangible. We can now connect the phone controller to the Unity prototype and test the multiplayer experience together. This is an important step because we are no longer only developing individual components or discussing how they might work. We can now experience more of the game as a complete system and identify issues that might not have been obvious when working on each part separately.
+
+At the same time, our focus is gradually shifting towards refinement. We are starting to pay more attention to details such as camera behaviour, map layout, visual consistency, and how the game will be presented in the actual exhibition environment. These areas are becoming increasingly important because the prototype needs to work not only as a game on our computers but also as an accessible experience for visitors who may encounter it for the first time.
+
+#### Avatar Highlighting and Map Connection
+
+Hubert has been working on the following areas:
+
+- Implementing the avatar-highlighting function, which allows players to identify their own characters more easily.
+- Working on the functions that connect the phone controller to the game map.
+
+I think avatar highlighting is a useful addition to the multiplayer experience. When several players are participating at the same time, it could become difficult for someone to recognize which character belongs to them, especially when multiple characters are moving around the same area. Having a way to highlight an individual avatar should make the relationship between the phone controller and the projected game more understandable.
+
+This is also connected to our earlier discussions about making the game easier to follow for exhibition visitors. We cannot assume that players will already understand the environment or know where their characters are located. Ideally, they should be able to identify their own characters without spending too much time searching through the projected screen.
+
+The map connection is also important because it helps connect the individual phone interface with the shared game environment. As the project develops, we should continue considering how much information players need on their phones and how much should remain visible on the main projection.
+
+#### Phone Connection, Camera Behaviour, and Visual Integration
+
+Alex has been working on the connection between the phone controller and the game, and the connection is now working successfully. This is an important milestone because we can finally test the gameplay using the phone controller as part of the actual experience, rather than treating the controller and Unity prototype as two separate components.
+
+He has also been communicating with Bianca about bringing the visual designs into the Unity prototype. This is another important step because the visual mock-ups need to be evaluated in the actual environment. We may need to adjust the scale, proportions, or level of detail once the designs are implemented.
+
+Another feature Alex worked on was the camera behaviour. The camera can adjust its focus depending on where the players are located:
+
+- If most or all of the players are gathered on one side of the map, the camera can focus more closely on that area.
+- If players are spread across different areas of the map, the camera can zoom out to show a larger portion of the environment.
+
+I think this is an important feature for our game because players may move around and gather in different areas. A fixed camera might not always provide enough information, especially if the gameplay becomes concentrated in one part of the map. Having the camera respond to player positions could help keep the relevant gameplay visible without requiring players to manually adjust the view.
+
+However, we also discussed a situation that still needs to be considered: what should happen when there are no players in the game?
+
+Some questions we need to think about include:
+
+- What should the projected screen display before anyone has joined?
+- Should the camera automatically zoom out to show the entire map?
+- Could showing the full environment help attract visitors by allowing them to see what the game looks like before participating?
+- Should the game display some kind of idle state when nobody is playing?
+
+We agreed that this is worth exploring, especially because the game may have periods when nobody is participating. The projected screen should still look intentional and presentable during those moments, rather than appearing as though the game has stopped working.
+
+#### Map Border and Layout Discussion
+
+We also discussed an issue with the current map border. At the moment, the border area is quite narrow, so it does not clearly feel like a separate border. It also leaves limited space for us to develop more interesting visual designs around the playable environment.
+
+One possible adjustment is to shorten the playable layer of the map slightly, creating more space around the edges for the border design.
+
+I think this is worth considering because the border is part of the overall presentation of the game. If the playable area takes up almost all the available space, there may not be enough room to make the environment feel complete. Giving the border more space could help create a clearer visual separation between the playable map and its surrounding environment.
+
+However, we also need to balance this with the actual gameplay area. We should not reduce the playable space too much just to make the border look better. If the game is intended to accommodate many players, having enough room to move around is still important.
+
+It would be useful to test different proportions directly in Unity and compare how they look when projected onto a larger screen. The best layout may not necessarily be the one that looks most balanced in a static screenshot. We also need to consider how much space players actually need during gameplay and whether the surrounding border makes the overall map easier to understand.
+
+#### Seasonal Visual Design
+
+Bianca has been exploring autumn and winter themes and communicating with Alex about how the visual designs can be integrated into the Unity prototype.
+
+She also mentioned that we need to test the scale of the visual assets to see whether they fit the actual game environment.
+
+Some of the things we need to consider include:
+
+- Testing different levels of detail, from simpler designs to more detailed versions.
+- Checking how the assets look when placed inside the Unity prototype.
+- Making sure the scale of the characters and environmental elements works with the existing map.
+- Simplifying the designs further if they become too detailed or do not fit the overall visual style.
+- Checking whether the different visual elements work together when viewed as one environment rather than as separate assets.
+
+I think this is an important stage because a design that looks good in a mock-up may not necessarily work as well inside the actual game. The size, proportions, and level of detail can look quite different once the assets are placed in the environment.
+
+Since our game will be projected onto a large screen, we also need to consider how the graphics will look from a distance. Some details may become difficult to see, while other elements may look too complicated when viewed together. Testing the designs directly in Unity will help us make more informed decisions instead of relying only on the Photoshop mock-ups.
+
+I also think Bianca's role in bringing the visual direction together is becoming increasingly important. Since different team members have been exploring different character and environment ideas, we need someone to help evaluate whether these designs belong to the same visual world. Otherwise, we may end up with several interesting individual designs that do not necessarily work together.
+
+#### Visual Mock-up Progress
+
+During the meeting, Hubert, Emma, and I also shared the character design references and ideas we had explored.
+
+We each approached the character designs from a slightly different direction. It was useful to compare them because the different approaches helped us think about not only the appearance of the characters but also their production requirements, recognizability, and relationship with the environment.
+
+ **Cubic Character Style**
+
+Hubert explored a more cubic character style. We thought this could be a good direction because the simpler geometric shapes may require fewer animations and could be easier to implement.
+
+One advantage of this approach is that the characters could share a consistent basic structure. We could potentially create different variations without having to design completely different character models each time.
+
+This is worth exploring because we need to consider not only how the characters look but also how much work is required to create and animate them. A simpler character design could help us maintain consistency across different characters without needing too many complicated animations.
+
+However, we should still consider whether the cubic style would give the characters enough personality. Since the game may have many players, we need to make sure the characters are distinguishable even if they share similar shapes.
+
+**Summer and Winter Animals**
+
+Emma explored different animal designs based on the summer and winter themes. She looked at different variations to see how the animals could fit into the seasonal visual direction.
+
+This gives us more options to compare, especially when thinking about how the characters could change based on the environment or season while still belonging to the same overall game world.
+
+Animal characters also offer opportunities for more recognizable silhouettes. Different animals can have distinct shapes, which could help players identify their characters more easily. At the same time, we need to make sure the designs share a consistent visual style so that they do not feel like unrelated characters brought together from different games.
+
+**Animal and Nature-Inspired Character Ideas**
+
+For my own exploration, I looked into animal and nature-inspired ****character ideas based on Bianca's visual direction. Through showcasing the mock-up, we thought that mushrooms could be interesting because they have a relatively simple shape but still allow for many variations.
+
+For example, we could explore different cap shapes, colours, sizes, and small decorative details while keeping the overall character structure consistent. This could give us a collection of characters that look different enough to be recognizable but still belong to the same design family.
+
+I think this could be a good balance between simplicity and variety. Rather than making every character completely different, we could use a shared basic shape and create variations that are relatively easy to produce. This may also make it easier for Bianca to refine the designs into a consistent set of final characters.
+
+**Overall Character Direction**
+
+Overall, I think the mock-up exploration is moving in a good direction. Previously, we were still trying to explore the overall theme, but now we are starting to turn those ideas into actual visual options that can be compared and tested.
+
+Having Bianca focus on the overall art direction also helps because the designs can gradually become more consistent instead of everyone developing separate visual styles. I think the next step should be to compare the different character approaches in the actual game environment. We should consider how they look next to the platforms, how easy they are to distinguish when several players are present, and whether their level of detail fits the projected display.
+
+At this stage, I would not say that we have finalized the character direction. The cubic, animal, and mushroom approaches each have different advantages, and it would be useful to keep the options open until we have seen how they work in Unity.
+
+### Meeting with Sabine and Gameplay Testing
+
+After reviewing our progress, we also met with Sabine and showed her what we had worked on so far. We asked her to try the game with us so that we could test the current prototype together.
+
+The phone controller connection and multiplayer features worked well during the testing. It was encouraging to see that we could connect through our phones and play together without having to rely on the keyboard or directly control the game from the computer.
+
+This was an important opportunity to experience the game from a more visitor-oriented perspective. During development, we are already familiar with the controls and mechanics, so it can sometimes be difficult to judge whether the game is actually understandable to someone who has not been involved in the project.
+
+One thing we noticed during this testing was how naturally people started explaining the game to one another. As the game became more playable, we found ourselves teaching others how to use the controller, explaining the gameplay, and encouraging them to join in.
+
+I found this quite interesting because it connects to one of our original goals for the project: creating a game that brings people together. Instead of needing someone to formally explain everything, players can learn from the people who are already playing. Someone might start by watching, ask another person how to play, and then join the game themselves.
+
+This kind of interaction could be especially suitable for the exhibition, where visitors may not arrive at the same time or know one another beforehand. The game could naturally encourage people to communicate and participate together.
+
+It also made me think that the social experience is not only determined by the mechanics we implement. The way people gather around the projection, observe what others are doing, and help newcomers participate can become part of the experience itself. This is something we should keep in mind when refining the onboarding and exhibition setup.
+
+We also discussed some possible features that could be explored in the future, such as adding phone-based reactions. For example, we could have a buzzer or another simple reaction function that players can activate through their phones.
+
+This could create more interaction between players, especially when something happens in the game, such as a bloom eliminating a character or a character respawning in another area or room. However, these are still ideas rather than confirmed features. We would need to consider whether they actually improve the experience and whether there is enough time to implement and test them.
+
+I think it is important not to add features simply because they sound interesting. We should first understand what the current gameplay needs. If a phone reaction creates a meaningful interaction or makes an event more engaging, it could be worth exploring. If it adds another control that players need to learn without improving the experience, it may not be necessary.
+
+### Projector Testing and Exhibition Layout
+
+We also borrowed a projector from CDA, since we knew Hubert had access to the account needed to borrow the equipment.
+
+This allowed us to test the game in a setup that was closer to how it might be presented during the exhibition. Instead of only looking at the game on our computer monitors, we could see how the map, QR code, and overall layout appeared when projected onto a larger screen.
+
+I think this was one of the more useful testing activities this week because it allowed us to evaluate the experience in a more realistic context. Some issues that might seem minor during normal development can become much more noticeable when the game is projected and people are standing around the screen.
+
+During the testing, we looked at:
+
+- How the map and gameplay appeared through the projector.
+- How the QR code was displayed and whether it could be scanned easily.
+- The overall layout and proportions of the projected screen.
+- How the graphics and game elements looked when viewed at a larger size.
+- How the gameplay felt when we played together using the projected display and phone controller.
+- Whether the projected layout provided enough space for visitors to see the game clearly.
+
+This was useful because some issues were not as obvious when we were only developing the game on our computers. Testing with the projector helped us understand what visitors would actually see and where we might need to make adjustments.
+
+**1. Moving the QR Code Outside the Projected Screen**
+
+One of the decisions we discussed was removing the QR code from the projected game screen.
+
+During testing, we noticed that the QR code could become difficult to scan because the projected image might appear distorted or unclear. We also noticed that players could accidentally cover the QR code when trying to scan it, as shown in one of the photos we took during testing.
+
+We therefore discussed printing the QR code and placing it somewhere nearby, such as on the wall or another visible area close to the projection.
+
+This would make the QR code easier for visitors to access without interfering with the actual game display. It would also free up more space on the projected screen, allowing the game itself to be displayed in a larger area.
+
+I think this is a good example of why testing the physical setup is important. Initially, displaying the QR code directly on the game screen seemed like a convenient solution because visitors could access everything from one place. However, when we tested it in practice, we realized that the projection itself could make scanning less reliable. Separating the QR code from the projected display may provide a simpler and more practical experience.
+
+We still need to print the QR code and test the setup again during our next session to make sure it works properly.
+
+**2. Moving the Map Display to the Phone Controller**
+
+We also reconsidered whether the full map feature should be displayed on the projected screen.
+
+After testing, we thought it might be better to put the map display directly into the phone controller instead. This could allow each player to refer to the map on their own phone and keep track of their position without taking up space on the main projected screen.
+
+I think this could be a better use of the available screen space because the projection should mainly focus on the actual gameplay. The map display may still be useful, but it does not necessarily need to take up part of the shared screen if players can access it individually through their controllers.
+
+However, this also introduces a new question: would having the map on the phone make the experience easier, or would players need to divide their attention too often between their phones and the projected game?
+
+We will need to test whether the map is convenient to use on a smaller screen and whether players can understand their surroundings without constantly switching their attention between the phone and the projection.
+
+This is still an idea for further development rather than an implemented change.
+
+**3. Reconsidering the Leaderboard**
+
+We also discussed whether we still needed to implement a leaderboard.
+
+As the game has developed, we feel that the leaderboard is no longer one of our main priorities. Our focus has shifted more towards the shared gameplay experience, player interactions, and making sure the game works smoothly for visitors.
+
+For this reason, we decided not to prioritize implementing the leaderboard in the current version. However, we will still document it as a possible future feature so that the next group can consider it if they want to expand the game.
+
+I think this is a good example of how our ideas and priorities have evolved as we tested the prototype. Some features may seem useful during the initial planning stage, but as we gain a better understanding of the actual gameplay, we can better evaluate how they fit into the overall experience.
+
+Although a leaderboard is not part of our current implementation, it is still a possible feature for future development. It could introduce another layer of competition and give players an additional reason to engage with the game. We can include it in our documentation as a potential direction to explore, alongside other ideas that could expand the experience beyond the current prototype.
+
+**4. Mosaic Block Ideas**
+
+We also briefly discussed how the mosaic blocks should be distributed across the island. One possibility is to place all the blocks in visible locations, while another is to hide some of them within the dust or environment for players to discover.
+
+The second approach could add a small exploration element to the gameplay. As players move around and create paths through the island, they may come across hidden mosaic blocks that they can collect and use. This could also help reduce repetitive gameplay, where players repeatedly move blocks from the same locations to build their paths.
+
+We have not settled on a final direction yet, but it is an idea worth exploring through further gameplay testing. We would need to consider whether hidden blocks make the experience more engaging without making the main objective or path-building process confusing.
+
+Overall, the projector testing was a valuable step because it helped us identify issues that we might not have noticed during normal development. It also gave us a better idea of how to organize the exhibition setup, especially the relationship between the projected screen and the phone controllers.
+
+### Documentation Discussion and Work Distribution
+
+Besides the gameplay and visual updates, I also shared the progress of the project documentation with the team. I showed everyone the current structure and explained some of the feedback Jonathan had given us about the final deliverables.
+
+Jonathan mentioned that he was not expecting a completely finished game, but he would like to receive the repository and be able to experiment with the prototype. He was also interested in seeing the art directions we explored and receiving a short report about our thoughts on the project, including what works, what is still uncertain, and what could be developed further.
+
+So the documentation version for Jonathan will be more concise and easier to follow, with more bullet points and visual examples. It will focus on:
+
+- What we explored and developed.
+- What currently works in the prototype.
+- What aspects are still uncertain or need improvement.
+- The art directions we considered.
+- Features or ideas that could be explored in future development.
+- Relevant screenshots and examples that help explain the current prototype.
+
+The goal is to give Jonathan a clear overview of the project without making the document unnecessarily long. Since he mainly wants to understand the prototype, explore the repository, and see what directions could be developed next, the document should prioritize useful information rather than describing every small development step.
+
+We also considered including our weekly journal entries as optional supporting material alongside the final documentation. They contain additional details about the project's progress, team discussions, feedback, and the reasoning behind some of our decisions throughout the semester. Jonathan can refer to them if he would like to learn more about how the project developed or explore some of the discussions and iterations behind the current prototype. They would be supplementary references rather than part of the main report.
+
+#### Creating a Documentation Channel
+
+To make it easier for everyone to contribute, we also created a separate documentation channel in Discord.
+
+The idea is for team members to upload images, screenshots, and other records whenever they test or work on different parts of the game. For example, we can use it to keep:
+
+- Screenshots of the Unity prototype at different stages.
+- Images of visual mock-ups and design explorations.
+- Photos from projector and gameplay testing.
+- Examples of different layouts or visual adjustments.
+- Records of features that work, issues we encounter, and changes we make.
+- Any additional technical screenshots or explanations that could be useful for the final documentation.
+
+I think this will be very helpful because documentation should not only happen at the end of the project. If we wait until the final week to collect everything, it may be difficult to find the original screenshots or remember why certain decisions were made.
+
+Having a shared place to record these materials should make it easier to track the development process and gather evidence for both versions of the documentation. It also allows everyone to contribute directly rather than having all the responsibility for collecting materials fall on one person.
+
+#### Dividing the Documentation Work
+
+Emma and I also discussed how we could divide the documentation tasks so that everyone has a clear area to work on and we do not overlap too much.
+
+We considered asking Hubert to help with the controller section because he is more familiar with the development and implementation of that part.
+
+For the historical development process, I suggested that Emma could help document what we did before the midterm presentation, including:
+
+1. Initial brainstorming.
+2. Using Figma to narrow down the ideas.
+3. Exploring the five categories.
+4. Selecting the three game concepts.
+5. Exploring and creating different versions of the three concepts.
+
+We also discussed including the different areas we considered during the development of those concepts, such as:
+
+- Leaderboard ideas.
+- Visual design.
+- Unity prototypes.
+- Gameplay considerations.
+- Controller design.
+
+For my own tasks, I will focus on the deliverable document for Jonathan. I will also start adding the images and graphics we have collected through research, design exploration, and testing. In addition, I will organize the records from our gameplay and projector testing so that we can use them as evidence in the documentation.
+
+I will also continue reviewing the overall document, leaving comments where more detail is needed or where the writing could be shortened. Once the other team members have contributed their sections, I can help make the writing and structure more consistent.
+
+I think dividing the work this way will make the process more manageable. Everyone can contribute based on the part of the project they are most familiar with, while I can focus on keeping the overall document organized and making sure that the different sections fit together.
+
+### Documentation and Testing Ideas
+
+After the meeting, I continued working on the documentation and thinking about how we could present the testing process more clearly.
+
+#### Preparing the Art Direction Documentation
+
+One of the things Jonathan specifically mentioned was that he wanted to see the art directions we explored throughout the project.
+
+I think this is an important part of the documentation because our final visual direction is only one result of a longer exploration process. We should also show what we tried, what we considered, and why some ideas were not carried forward.
+
+For example, we explored different themes, visual styles, character designs, and environmental elements before narrowing down the current direction. Some ideas may have looked interesting during the mock-up stage but did not work as well when placed in the actual game environment.
+
+I want to document these decisions rather than only showing the final designs. This could include:
+
+- The different visual themes and styles we explored.
+- Early character and environment mock-ups.
+- Visual ideas that were considered but not selected.
+- Designs that were too detailed or did not fit the gameplay.
+- Adjustments made to simplify the visuals for the Unity prototype.
+- Reasons for choosing or continuing to explore the current visual direction.
+
+I think this will help Jonathan understand not only what we created but also the reasoning behind our design decisions. It can also be useful for the next group because they will have a better understanding of what has already been explored and which directions may need further investigation.
+
+I also want to make sure that we include enough visual examples. Some design decisions are difficult to explain through text alone. Showing the earlier and later mock-ups side by side could make it easier to understand how the visual direction changed and what we learned from comparing different options.
+
+#### Organizing the Gameplay Testing Records
+
+I also started thinking about how we should document the gameplay testing itself.
+
+During our recent tests, we were able to identify several issues and make decisions based on what we experienced. For example, we reconsidered the QR-code placement, the map display, and the leaderboard after seeing how the game worked with the projector and phone controller.
+
+I think it would be useful to keep a record of these testing sessions in a more structured way. Rather than only writing down that we tested the game, we should also record:
+
+- What we were trying to test.
+- What setup or equipment we used.
+- Who participated in the test, where relevant.
+- What worked as expected.
+- What problems or limitations we noticed.
+- What feedback or behaviour we observed.
+- What changes we decided to make afterwards.
+- Which questions still need further testing.
+
+This would make it easier to explain how testing influenced the development of the game. It would also give us concrete examples to include in the final documentation.
+
+For example, the projector test did not simply confirm that the game could be displayed on a larger screen. It also helped us identify practical issues with the QR code and the amount of information shown on the projection. These observations led to discussions about printing the QR code separately and potentially moving the map display to the phone controller.
+
+I think recording the connection between the observation and the resulting decision is particularly important. Otherwise, the documentation might only show that we changed something without explaining why we made that change.
+
+#### Reviewing the Documentation and Identifying Areas for Improvement
+
+I also continued reviewing the current documentation and added comments directly in the document to indicate where I thought more information was needed.
+
+I noticed that some sections already explained the general idea clearly, but did not provide enough detail about the decisions or the actual implementation. Other sections contained information that could be shortened because the explanation was more detailed than necessary for the point being made.
+
+I wanted to make sure that we were not simply making every section longer for the sake of having more content. Instead, each section should have the appropriate level of detail depending on what it is trying to explain.
+
+For example, the technical development sections could benefit from more specific explanations from the people who worked directly on those features. Alex may be able to provide more detail about the Unity implementation and how the different gameplay systems connect. 
+
+I think this division is important because I can organize the overall document and identify where explanations are missing, but the people who implemented the features will have a better understanding of the technical decisions and challenges. Their input would help make those sections more accurate and informative.
+
+At the same time, I left comments where I thought the writing could be more concise. For example, some general descriptions of the project do not need to be repeated in several sections. We can explain the overall concept once and then use the remaining sections to discuss specific development decisions, implementation details, or testing results.
+
+My intention is to make the documentation more balanced. The technical sections should have enough depth to explain how the prototype works, while the general project descriptions and summaries should remain clear and concise. I also want to avoid having one person write every section, because each team member has different knowledge of the work they contributed.
+
+### Reflection
+
+Overall, I feel that the project has made quite a big step forward this week.
+
+The visual mock-up process is going well. Previously, Jonathan encouraged us to explore the overall theme and different art directions, and now we are starting to turn those explorations into actual mock-ups that can be compared and tested. Having Bianca focus on the overall visual direction also helps keep the designs consistent. She can bring the different ideas together, identify what works well, and decide which elements need to be simplified or adjusted.
+
+I also feel that the game is becoming much more tangible now. The phone controller can connect to the Unity prototype, and we can actually play together using our phones. The multiplayer features are working during our small-scale tests, and we have started testing the game through a projector. It is quite different from only looking at screenshots or discussing ideas because we can now experience the game more directly.
+
+One thing I particularly liked during the testing with Sabine was seeing how naturally people started teaching one another how to play. This made me feel that the game is gradually moving towards the kind of social experience we originally wanted. It is not only about having multiple players connected to the same game, but also about creating opportunities for people to communicate, help one another, and join in.
+
+The projector testing was also an important experience for me because it showed that some design decisions need to be reconsidered when we look at the game in its actual exhibition setup. For example, we realized that the QR code and map display do not necessarily need to take up space on the main projected screen. These are relatively small changes, but they could make the overall presentation much clearer and leave more room for the gameplay itself.
+
+I also think our team coordination is going well. Everyone has a clearer understanding of their responsibilities, and the different parts of the project are progressing at the same time. The development, visual design, and documentation are all moving forward step by step. We are also starting to record our progress more consistently, which should make the final documentation much easier to prepare.
+
+For my own part, I am realizing that documentation is not just about describing what we have completed. It is also about explaining why we made certain decisions, what we learned from testing, and what we would recommend for future development. I want to make sure that the final report gives Jonathan and the next group a useful overview of the project, rather than simply listing the features we implemented.
+
+Reviewing the document also made me think more carefully about how we should divide the writing responsibilities. I can help organize the structure, identify missing explanations, and make the overall writing more consistent, but I do not necessarily have the same level of technical knowledge as the people who implemented each feature. I think the documentation will be stronger if everyone contributes to the sections they understand best. For example, Alex can provide more detailed explanations of the Unity development and camera system, while Hubert can explain the controller implementation and connection process.
+
+At the same time, I do not want the final documentation to become unnecessarily long. Some sections need more technical depth or a clearer explanation of the decisions, while others can be written more concisely. I think finding the right balance is important, especially because we are preparing two documents for different audiences. The course documentation should preserve the development process and reasoning in more detail, whereas Jonathan's document should help him quickly understand the prototype, its current limitations, and possible directions for future development.
+
+Overall, I really enjoy how the project and team coordination are progressing. It feels like we are making noticeable progress every week, and it is rewarding to see the different ideas gradually become an actual game that we can play and test together.
+
+## Next Steps
+
+For the next week, we will continue refining the prototype and preparing for the exhibition setup. We plan to borrow the projector again to test the updated screen layout, especially the printed QR-code placement and the possibility of moving the map display to the phone controller.
+
+We will also continue checking the camera behaviour, map border, and visual assets in Unity. It would be useful to see whether the proposed layout adjustments make the game easier to view and whether the visual designs remain clear when projected.
+
+For my own work, I will focus on developing the documentation for Jonathan, adding the screenshots and images from our research and testing, and organizing the materials shared in the new Discord documentation channel. I will also continue reviewing the CART 470 documentation, adding comments where more detail or clarification is needed and identifying sections that could be made more concise.
+
+I will coordinate with Emma and Hubert on their assigned sections and follow up with the team members who can provide more detailed technical explanations for their respective areas. This should help us bring the documentation together while making sure that the information is accurate and that each section has an appropriate level of detail.
+
+I hope that by the next meeting, we can see how these adjustments work in the actual setup, collect more testing evidence, and have a clearer idea of what still needs to be improved before the final showcase.
