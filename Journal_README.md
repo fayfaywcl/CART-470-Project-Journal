@@ -3001,7 +3001,7 @@ At the same time, I do not want the final documentation to become unnecessarily 
 
 Overall, I really enjoy how the project and team coordination are progressing. It feels like we are making noticeable progress every week, and it is rewarding to see the different ideas gradually become an actual game that we can play and test together.
 
-## Next Steps
+### Next Steps
 
 For the next week, we will continue refining the prototype and preparing for the exhibition setup. We plan to borrow the projector again to test the updated screen layout, especially the printed QR-code placement and the possibility of moving the map display to the phone controller.
 
