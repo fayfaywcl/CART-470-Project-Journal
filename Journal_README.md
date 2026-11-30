@@ -2750,6 +2750,11 @@ At this stage, I would not say that we have finalized the character direction. T
 
 After reviewing our progress, we also met with Sabine and showed her what we had worked on so far. We asked her to try the game with us so that we could test the current prototype together.
 
+ <p align="left">
+      <img src="Media/Week11_ Game testing.jpg" alt="Week11_ Game testing.jpg" width="300" height="400">
+      <img src="Media/Week11_ multiplayer testing.jpg" alt="Week11_ multiplayer testing.jpg" width="300" height="400">
+     </p>
+
 The phone controller connection and multiplayer features worked well during the testing. It was encouraging to see that we could connect through our phones and play together without having to rely on the keyboard or directly control the game from the computer.
 
 This was an important opportunity to experience the game from a more visitor-oriented perspective. During development, we are already familiar with the controls and mechanics, so it can sometimes be difficult to judge whether the game is actually understandable to someone who has not been involved in the project.
@@ -2785,6 +2790,11 @@ During the testing, we looked at:
 - How the gameplay felt when we played together using the projected display and phone controller.
 - Whether the projected layout provided enough space for visitors to see the game clearly.
 
+ <p align="left">
+      <img src="Media/Week11_ Projector testing.jpg" alt="Week11_ Projector testing.jpg" width="300" height="400">
+      <img src="Media/Week11_ Projector testing(1).jpg" alt="Week11_ Projector testing(1).jpg" width="300" height="400">
+     </p>
+
 This was useful because some issues were not as obvious when we were only developing the game on our computers. Testing with the projector helped us understand what visitors would actually see and where we might need to make adjustments.
 
 **1. Moving the QR Code Outside the Projected Screen**
@@ -2792,6 +2802,10 @@ This was useful because some issues were not as obvious when we were only develo
 One of the decisions we discussed was removing the QR code from the projected game screen.
 
 During testing, we noticed that the QR code could become difficult to scan because the projected image might appear distorted or unclear. We also noticed that players could accidentally cover the QR code when trying to scan it, as shown in one of the photos we took during testing.
+
+ <p align="left">
+      <img src="Media/Week11_ Block the QR code.jpg" alt="Week11_ Block the QR code.jpg" width="300" height="400">
+     </p>
 
 We therefore discussed printing the QR code and placing it somewhere nearby, such as on the wall or another visible area close to the projection.
 
