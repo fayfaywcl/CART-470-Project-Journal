@@ -2732,7 +2732,7 @@ Animal characters also offer opportunities for more recognizable silhouettes. Di
 
 **Animal and Nature-Inspired Character Ideas**
 
-For my own exploration, I looked into animal and nature-inspired ****character ideas based on Bianca's visual direction. Through showcasing the mock-up, we thought that mushrooms could be interesting because they have a relatively simple shape but still allow for many variations.
+For my own exploration, I looked into animal and nature-inspired character ideas based on Bianca's visual direction. Through showcasing the mock-up, we thought that mushrooms could be interesting because they have a relatively simple shape but still allow for many variations.
 
 For example, we could explore different cap shapes, colours, sizes, and small decorative details while keeping the overall character structure consistent. This could give us a collection of characters that look different enough to be recognizable but still belong to the same design family.
 
